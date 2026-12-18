@@ -1,0 +1,155 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 2025: 2500 params (5 qubits, depth 250 = over-parameterised)
+Time elapsed (seconds): 41.61229419708252
+Time elapsed (seconds): 38.392553091049194
+Time elapsed (seconds): 24.356329917907715
+Time elapsed (seconds): 25.49928879737854
+Time elapsed (seconds): 25.777719020843506
+Time elapsed (seconds): 24.277827978134155
+Time elapsed (seconds): 46.712039947509766
+Time elapsed (seconds): 61.62909007072449
+Time elapsed (seconds): 22.85625386238098
+Time elapsed (seconds): 25.375441789627075
+Time elapsed (seconds): 12.521657943725586
+Time elapsed (seconds): 20.124526023864746
+Time elapsed (seconds): 18.085620880126953
+Time elapsed (seconds): 17.250767707824707
+Time elapsed (seconds): 21.69987988471985
+Time elapsed (seconds): 12.24334168434143
+Time elapsed (seconds): 15.353336095809937
+Time elapsed (seconds): 12.513882875442505
+Time elapsed (seconds): 8.835386753082275
+Time elapsed (seconds): 9.355712175369263
+Time elapsed (seconds): 7.4890968799591064
+Time elapsed (seconds): 19.03975486755371
+Time elapsed (seconds): 13.937936067581177
+Time elapsed (seconds): 9.537750005722046
+Time elapsed (seconds): 22.56247615814209
+   QuACK         units=   1310000 (E:25000 G:126)  best=-4.414073 reach=None  [2593s]
+   GD lr=1e-3    units= 250000000 (E:0 G:25000)  best=-4.469456 reach=1230000  [1389s]
+   Adam lr=1e-2  units= 250000000 (E:0 G:25000)  best=-4.469456 reach=350000  [1393s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 7: 2500 params (5 qubits, depth 250 = over-parameterised)
+Time elapsed (seconds): 8.935801982879639
+Time elapsed (seconds): 5.844916820526123
+Time elapsed (seconds): 7.009541034698486
+Time elapsed (seconds): 5.311635971069336
+Time elapsed (seconds): 6.044212102890015
+Time elapsed (seconds): 6.745534896850586
+Time elapsed (seconds): 5.322691917419434
+Time elapsed (seconds): 5.816744804382324
+Time elapsed (seconds): 5.904152154922485
+Time elapsed (seconds): 6.146445035934448
+Time elapsed (seconds): 8.067803144454956
+Time elapsed (seconds): 5.931311845779419
+Time elapsed (seconds): 5.627779245376587
+Time elapsed (seconds): 6.113948822021484
+Time elapsed (seconds): 6.328422784805298
+Time elapsed (seconds): 8.147774934768677
+Time elapsed (seconds): 7.602815866470337
+Time elapsed (seconds): 6.97637414932251
+Time elapsed (seconds): 7.113796234130859
+Time elapsed (seconds): 18.804638147354126
+Time elapsed (seconds): 18.64775800704956
+Time elapsed (seconds): 21.147549867630005
+Time elapsed (seconds): 6.02682089805603
+Time elapsed (seconds): 7.02504301071167
+Time elapsed (seconds): 6.499991178512573
+   QuACK         units=   1310000 (E:25000 G:126)  best=-4.459249 reach=674052  [1557s]
+   GD lr=1e-3    units= 250000000 (E:0 G:25000)  best=-4.469481 reach=1250000  [1290s]
+   Adam lr=1e-2  units= 250000000 (E:0 G:25000)  best=-4.469469 reach=420000  [1466s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 42: 2500 params (5 qubits, depth 250 = over-parameterised)
+Time elapsed (seconds): 9.746120929718018
+Time elapsed (seconds): 7.576792001724243
+Time elapsed (seconds): 7.500673055648804
+Time elapsed (seconds): 4.105651378631592
+Time elapsed (seconds): 7.973264217376709
+Time elapsed (seconds): 6.903331756591797
+Time elapsed (seconds): 5.147281885147095
+Time elapsed (seconds): 7.425008773803711
+Time elapsed (seconds): 6.508064031600952
+Time elapsed (seconds): 6.28737211227417
+Time elapsed (seconds): 7.077526092529297
+Time elapsed (seconds): 9.226229190826416
+Time elapsed (seconds): 5.891009092330933
+Time elapsed (seconds): 6.475541114807129
+Time elapsed (seconds): 7.032187223434448
+Time elapsed (seconds): 6.390830039978027
+Time elapsed (seconds): 7.122300148010254
+Time elapsed (seconds): 8.021448135375977
+Time elapsed (seconds): 7.1518120765686035
+Time elapsed (seconds): 9.362108945846558
+Time elapsed (seconds): 7.044186115264893
+Time elapsed (seconds): 7.843226909637451
+Time elapsed (seconds): 6.333590030670166
+Time elapsed (seconds): 5.826555967330933
+Time elapsed (seconds): 6.665989875793457
+   QuACK         units=   1310000 (E:25000 G:126)  best=-4.432209 reach=None  [1542s]
+   GD lr=1e-3    units= 250000000 (E:0 G:25000)  best=-4.469462 reach=1200000  [1364s]
+   Adam lr=1e-2  units= 250000000 (E:0 G:25000)  best=-4.469467 reach=370000  [1327s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 11: 2500 params (5 qubits, depth 250 = over-parameterised)
+Time elapsed (seconds): 6.5545220375061035
+Time elapsed (seconds): 4.074094772338867
+Time elapsed (seconds): 7.244652032852173
+Time elapsed (seconds): 6.479249000549316
+Time elapsed (seconds): 5.693279027938843
+Time elapsed (seconds): 5.870306015014648
+Time elapsed (seconds): 5.905123710632324
+Time elapsed (seconds): 17.827674865722656
+Time elapsed (seconds): 18.051449060440063
+Time elapsed (seconds): 18.488433837890625
+Time elapsed (seconds): 0.8035330772399902
+Time elapsed (seconds): 0.8674271106719971
+Time elapsed (seconds): 0.7791850566864014
+Time elapsed (seconds): 0.8897500038146973
+Time elapsed (seconds): 3.557839870452881
+Time elapsed (seconds): 0.769057035446167
+Time elapsed (seconds): 1.8478877544403076
+Time elapsed (seconds): 0.8900160789489746
+Time elapsed (seconds): 2.4074900150299072
+Time elapsed (seconds): 0.8256690502166748
+Time elapsed (seconds): 0.8748531341552734
+Time elapsed (seconds): 2.2440502643585205
+Time elapsed (seconds): 0.915726900100708
+Time elapsed (seconds): 0.8569841384887695
+Time elapsed (seconds): 2.0845160484313965
+   QuACK         units=   1310000 (E:25000 G:126)  best=-4.462306 reach=1246284  [1400s]
+   GD lr=1e-3    units= 250000000 (E:0 G:25000)  best=-4.469468 reach=1250000  [1193s]
+   Adam lr=1e-2  units= 250000000 (E:0 G:25000)  best=-4.469455 reach=490000  [1109s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 99: 2500 params (5 qubits, depth 250 = over-parameterised)
+Time elapsed (seconds): 0.35257697105407715
+Time elapsed (seconds): 0.3234870433807373
+Time elapsed (seconds): 0.32347798347473145
+Time elapsed (seconds): 0.3324463367462158
+Time elapsed (seconds): 0.32265686988830566
+Time elapsed (seconds): 0.42400598526000977
+Time elapsed (seconds): 0.3380899429321289
+Time elapsed (seconds): 0.33589887619018555
+Time elapsed (seconds): 0.3282470703125
+Time elapsed (seconds): 0.3250908851623535
+Time elapsed (seconds): 0.32895588874816895
+Time elapsed (seconds): 0.32803893089294434
+Time elapsed (seconds): 0.7283649444580078
+Time elapsed (seconds): 0.36388707160949707
+Time elapsed (seconds): 0.35087060928344727
+Time elapsed (seconds): 0.343339204788208
+Time elapsed (seconds): 0.3503079414367676
+Time elapsed (seconds): 0.3673229217529297
+Time elapsed (seconds): 0.34807491302490234
+Time elapsed (seconds): 0.3381631374359131
+Time elapsed (seconds): 0.35266709327697754
+Time elapsed (seconds): 0.3339059352874756
+Time elapsed (seconds): 0.5478081703186035
+Time elapsed (seconds): 0.33509111404418945
+Time elapsed (seconds): 0.3369181156158447
+   QuACK         units=   1310000 (E:25000 G:126)  best=-4.426495 reach=727654  [866s]
+   GD lr=1e-3    units= 250000000 (E:0 G:25000)  best=-4.469467 reach=1240000  [852s]
+   Adam lr=1e-2  units= 250000000 (E:0 G:25000)  best=-4.469461 reach=440000  [853s]

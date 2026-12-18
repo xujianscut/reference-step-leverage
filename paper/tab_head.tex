@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{circuit evaluations to reach $E^\star$ ($\times10^3$)} & & \multicolumn{4}{c}{gap at the surrogate's own budget} & \\
+\cmidrule(lr){2-5}\cmidrule(lr){7-10}
+$n$ & GD $\eta{=}0.01$ & GD $\eta{=}0.3$ & Adam & L-BFGS & surrogate & GD $\eta{=}0.3$ & Adam & L-BFGS & surrogate & ratio \\
+\midrule
+$8$ & 967$\pm$39 & 34$\pm$9 & 15$\pm$2 & 8$\pm$2 & 20$\pm$3 & 0.007$\pm$0.003 & -0.002$\pm$0.001 & -0.005$\pm$0.002 & 0.071$\pm$0.023 & 5.0$\pm$0.9 \\
+$20$ & 2757$\pm$52 & 79$\pm$9 & 38$\pm$7 & 16$\pm$2 & 48$\pm$7 & 0.020$\pm$0.008 & -0.010$\pm$0.007 & -0.027$\pm$0.010 & 0.200$\pm$0.107 & 4.8$\pm$0.5 \\
+$40$ & 5647$\pm$34 & 184$\pm$20 & 75$\pm$12 & 34$\pm$2 & 129$\pm$35 & 0.024$\pm$0.016 & -0.046$\pm$0.020 & -0.067$\pm$0.018 & 1.277$\pm$1.247 & 6.6$\pm$2.4 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,12 @@
+\begin{tabular}{lll}
+\toprule
+optimizer & setting & how chosen \\
+\midrule
+GD (reference, physics-informed) & $\eta=10^{-2}$ & as released \\
+GD (reference, Koopman) & $\eta=5\times10^{-6}$ & as released \\
+GD (tuned) & $\eta\in\{0.1,\,0.3\}$ & grid over $\{0.03,0.1,0.3\}$ \\
+Heavy-ball & $\eta=0.03$, $\beta=0.9$ & textbook defaults \\
+Adam & $\eta=0.1$, $\beta_1=0.9$, $\beta_2=0.999$, $\epsilon=10^{-8}$ & $\eta$ from $\{0.01,0.05,0.1\}$ \\
+L-BFGS-B & \texttt{scipy} defaults, \texttt{maxiter}=\texttt{maxfun}=3000 & no tuning \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,20 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{$E^\star{+}10^{-1}$} & \multicolumn{2}{c}{$E^\star{+}10^{-2}$} & \multicolumn{2}{c}{$E^\star{+}10^{-3}$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+method & cost & reached & cost & reached & cost & reached \\
+\midrule
+\multicolumn{7}{l}{\itshape TFIM, $n=8$, 5 seeds} \\
+\quad GD $\eta{=}0.01$ (reference) & 29$\pm$3 & 5/5 & 539$\pm$121 & 5/5 & 967$\pm$38 & 5/5 \\
+\quad GD $\eta{=}0.3$ & 1$\pm$0 & 5/5 & 17$\pm$5 & 5/5 & 34$\pm$9 & 5/5 \\
+\quad Adam & 6$\pm$0 & 5/5 & 11$\pm$1 & 5/5 & 15$\pm$2 & 5/5 \\
+\quad L-BFGS & 2$\pm$0 & 5/5 & 5$\pm$1 & 5/5 & 8$\pm$2 & 5/5 \\
+\quad surrogate, then its base & 40$\pm$4 & 5/5 & 127$\pm$15 & 5/5 & 177$\pm$27 & 5/5 \\
+\multicolumn{7}{l}{\itshape TFIM, $n=20$, 5 seeds} \\
+\quad GD $\eta{=}0.01$ (reference) & 302$\pm$62 & 5/5 & 2052$\pm$256 & 5/5 & 2756$\pm$51 & 5/5 \\
+\quad GD $\eta{=}0.3$ & 11$\pm$3 & 5/5 & 59$\pm$9 & 5/5 & 79$\pm$9 & 5/5 \\
+\quad Adam & 21$\pm$1 & 5/5 & 34$\pm$6 & 5/5 & 38$\pm$7 & 5/5 \\
+\quad L-BFGS & 6$\pm$1 & 5/5 & 13$\pm$1 & 5/5 & 16$\pm$2 & 5/5 \\
+\quad surrogate, then its base & 211$\pm$173 & 5/5 & 878$\pm$712 & 5/5 & 751$\pm$674 & 4/5 \\
+\bottomrule
+\end{tabular}

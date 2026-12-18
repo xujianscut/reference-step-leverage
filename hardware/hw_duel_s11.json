@@ -1,0 +1,15 @@
+{
+ "backend": "ibm_kawasaki",
+ "seed": 11,
+ "start": -1.776940040939101,
+ "iters": 30,
+ "shots": 4096,
+ "Adam": {
+  "device_evals": 990,
+  "final_exact": -12.216150651092182
+ },
+ "GD_ref": {
+  "device_evals": 990,
+  "final_exact": -11.846368608616416
+ }
+}

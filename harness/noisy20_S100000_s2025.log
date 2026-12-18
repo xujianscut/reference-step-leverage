@@ -1,0 +1,68 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+nq=20 S=100000 seed=2025  sigma_E=0.0569  E*=-20.362183
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Step: 10,	Energy: -5.552716308060647
+Step: 20,	Energy: -10.025150125957058
+Training finished
+Epoch 3000, Training Loss: 0.065923, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.065920, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 3.053433, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 3.053432, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.073686, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.073683, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 2.870230, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 2.870229, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 0.090867, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.090866, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 10.339552, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 10.339550, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.082532, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.082531, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 2.292904, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 2.292903, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.093222, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.093221, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 7.672890, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 7.672889, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.095194, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.095193, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 9.957500, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 9.957499, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.082309, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.082309, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 8.135642, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 8.135641, Output Loss: 0.000001
+Training finished
+Step: 10,	Energy: -19.880665806570526
+Epoch 3000, Training Loss: 0.064206, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.064205, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 2.237442, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 2.237441, Output Loss: 0.000000
+Training finished
+Epoch 3000, Training Loss: 0.109197, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.109196, Output Loss: 0.000000
+Training finished
+  surrogate  units=    27396 gap=+0.3355  [2205s]
+  GD0.3      units=    82320 gap@B=+0.0208 reach=45840
+  Adam       units=    82320 gap@B=-0.0020 reach=25920
+  SPSA       units=    82192 gap@B=+0.2477 reach=None

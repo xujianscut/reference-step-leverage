@@ -1,0 +1,16 @@
+\begin{tabular}{ll}
+\toprule
+quantity & value \\
+\midrule
+qubits $n$ & $8,\;20,\;40$ (TFIM, Heisenberg); $5$ and $3$ (Koopman regime) \\
+ansatz depth & $3$; $250$ and $30$ in the over-parameterised regime \\
+parameters $p$ & $48,\;120,\;240$; $1250$ and $180$ \\
+initial parameters & $\mathcal{U}[0,1]^p$, as in both released codebases \\
+seeds & $2025,\,7,\,42,\,11,\,99$ ($+\,123,\,7777$ for $3$-qubit Koopman); Koopman $5$q: released init.\ and $1$--$6$ \\
+reference horizon & $6000$ steps at $\eta{=}10^{-2}$ (physics-informed); $25000$ at $\eta{=}5{\times}10^{-6}$ (Koopman) \\
+success criterion & $E\le E^\star+10^{-3}$, one-sided, on the true energy \\
+ground-state check & DMRG2, bond dimensions $16/32/64/128$, tol $10^{-10}$ \\
+shot counts $S$ & $10^{2},10^{3},10^{4}$ ($n=8$, multinomial); $10^{3},10^{4},10^{5}$ ($n=20$, Gaussian); $\|c\|_2=\sqrt{(n-1)+n/4}$ \\
+resource unit & $G\,n_{\mathrm{energy}}+2pG\,n_{\mathrm{grad}}$, $G=2$ \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,39 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+nq=8 S=10000 seed=42  sigma_E=0.1095  E*=-7.630465
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Step: 10,	Energy: -1.812406295802396
+Step: 20,	Energy: -3.5843333452705908
+Training finished
+Epoch 3000, Training Loss: 0.002723, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.002720, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.000239, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.000237, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.000012, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000011, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Training finished
+  surrogate  units=    16740 gap=+0.0683  [1240s]
+  GD0.3      units=    50304 gap@B=+0.0395 reach=None
+  Adam       units=    50304 gap@B=+0.0325 reach=None
+  SPSA       units=    50224 gap@B=+0.0851 reach=None

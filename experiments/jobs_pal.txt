@@ -1,0 +1,206 @@
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.003
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.03
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.003
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 8 --seed 7 --eta 0.03
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1
+python palqo_eta.py --nq 8 --seed 7 --eta 0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.003
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 8 --seed 42 --eta 0.03
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1
+python palqo_eta.py --nq 8 --seed 42 --eta 0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.003
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 8 --seed 11 --eta 0.03
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1
+python palqo_eta.py --nq 8 --seed 11 --eta 0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.003
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 8 --seed 99 --eta 0.03
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1
+python palqo_eta.py --nq 8 --seed 99 --eta 0.3
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.03
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.1
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.3
+python palqo_eta.py --nq 20 --seed 7 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 20 --seed 7 --eta 0.03
+python palqo_eta.py --nq 20 --seed 7 --eta 0.1
+python palqo_eta.py --nq 20 --seed 7 --eta 0.3
+python palqo_eta.py --nq 20 --seed 42 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 20 --seed 42 --eta 0.03
+python palqo_eta.py --nq 20 --seed 42 --eta 0.1
+python palqo_eta.py --nq 20 --seed 42 --eta 0.3
+python palqo_eta.py --nq 20 --seed 11 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 20 --seed 11 --eta 0.03
+python palqo_eta.py --nq 20 --seed 11 --eta 0.1
+python palqo_eta.py --nq 20 --seed 11 --eta 0.3
+python palqo_eta.py --nq 20 --seed 99 --eta 0.01 --arms adam,gd0.3,lbfgs
+python palqo_eta.py --nq 20 --seed 99 --eta 0.03
+python palqo_eta.py --nq 20 --seed 99 --eta 0.1
+python palqo_eta.py --nq 20 --seed 99 --eta 0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.03 --tscale 1
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --tscale 1
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.3 --tscale 1
+python palqo_eta.py --nq 8 --seed 7 --eta 0.03 --tscale 1
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --tscale 1
+python palqo_eta.py --nq 8 --seed 7 --eta 0.3 --tscale 1
+python palqo_eta.py --nq 8 --seed 42 --eta 0.03 --tscale 1
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --tscale 1
+python palqo_eta.py --nq 8 --seed 42 --eta 0.3 --tscale 1
+python palqo_eta.py --nq 8 --seed 11 --eta 0.03 --tscale 1
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --tscale 1
+python palqo_eta.py --nq 8 --seed 11 --eta 0.3 --tscale 1
+python palqo_eta.py --nq 8 --seed 99 --eta 0.03 --tscale 1
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --tscale 1
+python palqo_eta.py --nq 8 --seed 99 --eta 0.3 --tscale 1
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise gauss --S 100
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise gauss --S 1000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --noise gauss --S 10000
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.01 --noise gauss --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.01 --noise gauss --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 2025 --eta 0.01 --noise gauss --S 100000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise gauss --S 100
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise gauss --S 1000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --noise gauss --S 10000
+python palqo_eta.py --nq 20 --seed 7 --eta 0.01 --noise gauss --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 7 --eta 0.01 --noise gauss --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 7 --eta 0.01 --noise gauss --S 100000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise gauss --S 100
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise gauss --S 1000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --noise gauss --S 10000
+python palqo_eta.py --nq 20 --seed 42 --eta 0.01 --noise gauss --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 42 --eta 0.01 --noise gauss --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 42 --eta 0.01 --noise gauss --S 100000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise gauss --S 100
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise gauss --S 1000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --noise gauss --S 10000
+python palqo_eta.py --nq 20 --seed 11 --eta 0.01 --noise gauss --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 11 --eta 0.01 --noise gauss --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 11 --eta 0.01 --noise gauss --S 100000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --noise shot --S 100 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise gauss --S 100
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --noise shot --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise gauss --S 1000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --noise shot --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --noise gauss --S 10000
+python palqo_eta.py --nq 20 --seed 99 --eta 0.01 --noise gauss --S 1000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 99 --eta 0.01 --noise gauss --S 10000 --arms adam,gd0.3
+python palqo_eta.py --nq 20 --seed 99 --eta 0.01 --noise gauss --S 100000 --arms adam,gd0.3
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --pre 200
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --pre 500
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --pre 8000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --epoch 1000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --epoch 10000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --outer 40
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --hid 0.25
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.01 --hid 4
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --pre 200
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --pre 500
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --pre 8000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --epoch 1000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --epoch 10000
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --outer 40
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --hid 0.25
+python palqo_eta.py --nq 8 --seed 2025 --eta 0.1 --hid 4
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --pre 200
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --pre 500
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --pre 8000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --epoch 1000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --epoch 10000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --outer 40
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --hid 0.25
+python palqo_eta.py --nq 8 --seed 7 --eta 0.01 --hid 4
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --pre 200
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --pre 500
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --pre 8000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --epoch 1000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --epoch 10000
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --outer 40
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --hid 0.25
+python palqo_eta.py --nq 8 --seed 7 --eta 0.1 --hid 4
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --pre 200
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --pre 500
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --pre 8000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --epoch 1000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --epoch 10000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --outer 40
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --hid 0.25
+python palqo_eta.py --nq 8 --seed 42 --eta 0.01 --hid 4
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --pre 200
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --pre 500
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --pre 8000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --epoch 1000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --epoch 10000
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --outer 40
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --hid 0.25
+python palqo_eta.py --nq 8 --seed 42 --eta 0.1 --hid 4
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --pre 200
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --pre 500
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --pre 8000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --epoch 1000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --epoch 10000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --outer 40
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --hid 0.25
+python palqo_eta.py --nq 8 --seed 11 --eta 0.01 --hid 4
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --pre 200
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --pre 500
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --pre 8000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --epoch 1000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --epoch 10000
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --outer 40
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --hid 0.25
+python palqo_eta.py --nq 8 --seed 11 --eta 0.1 --hid 4
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --pre 200
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --pre 500
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --pre 8000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --epoch 1000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --epoch 10000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --outer 40
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --hid 0.25
+python palqo_eta.py --nq 8 --seed 99 --eta 0.01 --hid 4
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --pre 200
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --pre 500
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --pre 8000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --epoch 1000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --epoch 10000
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --outer 40
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --hid 0.25
+python palqo_eta.py --nq 8 --seed 99 --eta 0.1 --hid 4
+python palqo_eta.py --nq 40 --seed 2025 --eta 0.01
+python palqo_eta.py --nq 40 --seed 2025 --eta 0.3
+python palqo_eta.py --nq 40 --seed 7 --eta 0.01
+python palqo_eta.py --nq 40 --seed 7 --eta 0.3
+python palqo_eta.py --nq 40 --seed 42 --eta 0.01
+python palqo_eta.py --nq 40 --seed 42 --eta 0.3

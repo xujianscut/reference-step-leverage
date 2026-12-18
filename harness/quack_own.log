@@ -1,0 +1,21 @@
+2026-08-21 18:40:26.473129: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_MakeArrayFn] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-08-21 20:36:53.898091: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 1h58m27.431411s
+
+********************************
+[Compiling module jit_MakeArrayFn] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 2025: 2500 params (5 qubits, depth 250 = overparameterised)
+./QuACK/dmd_sw.py:56: RuntimeWarning: overflow encountered in matmul
+  X_pred.append(K @ X_last)
+./QuACK/dmd_sw.py:56: RuntimeWarning: invalid value encountered in matmul
+  X_pred.append(K @ X_last)
+Time elapsed (seconds): 0.39465808868408203
+Time elapsed (seconds): 0.35636019706726074
+   QuACK         units=     52000 (E:1000 G:10)  best=-0.854782 reach=None  [35s]
+   GD lr=1e-3    units= 125000000 (E:0 G:25000)  best=-4.469456 reach=615000  [820s]
+   Adam lr=1e-2  units= 125000000 (E:0 G:25000)  best=-4.469456 reach=175000  [817s]

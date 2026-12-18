@@ -1,0 +1,57 @@
+{
+ "p20_s11.log": {
+  "total_calls": 134,
+  "n_energy": 18,
+  "n_grad": 116
+ },
+ "p20_s42.log": {
+  "total_calls": 159,
+  "n_energy": 18,
+  "n_grad": 141
+ },
+ "p20_s7.log": {
+  "total_calls": 124,
+  "n_energy": 18,
+  "n_grad": 106
+ },
+ "p20_s99.log": {
+  "total_calls": 138,
+  "n_energy": 18,
+  "n_grad": 120
+ },
+ "p40_s2025.log": {
+  "total_calls": 150,
+  "n_energy": 18,
+  "n_grad": 132
+ },
+ "p8_s11.log": {
+  "total_calls": 120,
+  "n_energy": 18,
+  "n_grad": 102
+ },
+ "p8_s2025.log": {
+  "total_calls": 130,
+  "n_energy": 18,
+  "n_grad": 112
+ },
+ "p8_s42.log": {
+  "total_calls": 138,
+  "n_energy": 18,
+  "n_grad": 120
+ },
+ "p8_s7.log": {
+  "total_calls": 157,
+  "n_energy": 18,
+  "n_grad": 139
+ },
+ "p8_s99.log": {
+  "total_calls": 162,
+  "n_energy": 18,
+  "n_grad": 144
+ },
+ "palqo20.log": {
+  "total_calls": 126,
+  "n_energy": 18,
+  "n_grad": 108
+ }
+}

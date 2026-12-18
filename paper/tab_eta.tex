@@ -1,0 +1,20 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+& & base alone & \multicolumn{2}{c}{surrogate's fixed protocol} & surrogate, then base & gain over & faster, \\
+\cmidrule(lr){4-5}
+$n$ & base $\eta$ & to $E^\star{+}10^{-3}$ & spent & gap at end & to $E^\star{+}10^{-3}$ & its own base & $p_{\mathrm{W}}$ \\
+\midrule
+$8$ & $0.003$ & $>$1152 & 40$\pm$0 & 0.732$\pm$0.142 & 513$\pm$77~(5/5) & $>$2.3$\pm$0.4 & 5/5, 0.062 \\
+$8$ & $0.01$ & 967$\pm$38 & 31$\pm$8 & 0.183$\pm$0.025 & 177$\pm$27~(5/5) & 5.55$\pm$0.85 & 5/5, 0.062 \\
+$8$ & $0.03$ & 323$\pm$10 & 32$\pm$6 & 0.161$\pm$0.149 & 79$\pm$30~(5/5) & 4.53$\pm$1.54 & 5/5, 0.062 \\
+$8$ & $0.1$ & 99$\pm$9 & 31$\pm$9 & 0.040$\pm$0.021 & 62$\pm$27~(5/5) & 1.82$\pm$0.72 & 4/5, 0.125 \\
+$8$ & $0.3$ & 34$\pm$9 & 44$\pm$0 & 0.045$\pm$0.014 & 74$\pm$9~(5/5) & 0.46$\pm$0.06 & 0/5, 0.062 \\
+\multicolumn{8}{l}{\quad\itshape no surrogate, $n=8$: Adam 15$\pm$2; L-BFGS 8$\pm$2} \\
+\midrule
+$20$ & $0.01$ & 2756$\pm$51 & 62$\pm$25 & 2.047$\pm$4.104 & 751$\pm$674~(4/5) & 5.89$\pm$3.61 & 4/4, 0.125 \\
+$20$ & $0.03$ & 894$\pm$18 & 92$\pm$0 & 0.134$\pm$0.024 & 236$\pm$45~(5/5) & 3.89$\pm$0.69 & 5/5, 0.062 \\
+$20$ & $0.1$ & 252$\pm$20 & 97$\pm$7 & 0.169$\pm$0.062 & 244$\pm$112~(5/5) & 1.25$\pm$0.59 & 3/5, 0.812 \\
+$20$ & $0.3$ & 79$\pm$9 & 109$\pm$0 & 0.105$\pm$0.022 & 178$\pm$9~(5/5) & 0.44$\pm$0.03 & 0/5, 0.062 \\
+\multicolumn{8}{l}{\quad\itshape no surrogate, $n=20$: Adam 38$\pm$7; L-BFGS 16$\pm$2} \\
+\bottomrule
+\end{tabular}

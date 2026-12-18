@@ -1,0 +1,82 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Step: 10,	Energy: -1.8257348537445068
+Step: 20,	Energy: -3.4431381225585938
+[nq=8 seed=11] VQE baseline: 20 iters -> 20 oracle calls, E=-3.443138
+  PINN hidden=2400  params=11.8M  dev=mps
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Epoch 3000, Training Loss: 0.000005, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.000003, Output Loss: 0.000000
+Training finished
+   outer  0: oracle_total=24 (PALQO used 4)  bestE=-7.323041  [23s]
+Epoch 3000, Training Loss: 0.002965, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.002963, Output Loss: 0.000001
+Training finished
+   outer  1: oracle_total=28 (PALQO used 8)  bestE=-7.377378  [47s]
+Epoch 3000, Training Loss: 0.000496, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.000495, Output Loss: 0.000001
+Training finished
+   outer  2: oracle_total=33 (PALQO used 13)  bestE=-7.393416  [70s]
+Epoch 3000, Training Loss: 0.000235, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.000233, Output Loss: 0.000001
+Training finished
+   outer  3: oracle_total=39 (PALQO used 19)  bestE=-7.407806  [93s]
+Epoch 3000, Training Loss: 0.000175, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.000173, Output Loss: 0.000001
+Training finished
+   outer  4: oracle_total=46 (PALQO used 26)  bestE=-7.420717  [117s]
+Epoch 3000, Training Loss: 0.000156, LR: 0.000000e+00
+Theta Loss: 0.000001, Epsilon Loss: 0.000154, Output Loss: 0.000001
+Training finished
+   outer  5: oracle_total=50 (PALQO used 30)  bestE=-7.444479  [140s]
+Epoch 3000, Training Loss: 0.000828, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000827, Output Loss: 0.000001
+Training finished
+   outer  6: oracle_total=55 (PALQO used 35)  bestE=-7.452845  [165s]
+Epoch 3000, Training Loss: 0.000543, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000542, Output Loss: 0.000001
+Training finished
+   outer  7: oracle_total=61 (PALQO used 41)  bestE=-7.460396  [189s]
+Epoch 3000, Training Loss: 0.000471, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000470, Output Loss: 0.000001
+Training finished
+   outer  8: oracle_total=68 (PALQO used 48)  bestE=-7.467217  [213s]
+Epoch 3000, Training Loss: 0.000480, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000479, Output Loss: 0.000001
+Training finished
+   outer  9: oracle_total=72 (PALQO used 52)  bestE=-7.479424  [237s]
+Epoch 3000, Training Loss: 0.001089, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.001088, Output Loss: 0.000001
+Training finished
+   outer 10: oracle_total=77 (PALQO used 57)  bestE=-7.484030  [261s]
+Epoch 3000, Training Loss: 0.000771, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000770, Output Loss: 0.000001
+Training finished
+   outer 11: oracle_total=83 (PALQO used 63)  bestE=-7.488222  [285s]
+Epoch 3000, Training Loss: 0.000726, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000725, Output Loss: 0.000001
+Training finished
+   outer 12: oracle_total=90 (PALQO used 70)  bestE=-7.492044  [310s]
+Epoch 3000, Training Loss: 0.000785, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000784, Output Loss: 0.000001
+Training finished
+   outer 13: oracle_total=98 (PALQO used 78)  bestE=-7.495527  [333s]
+Epoch 3000, Training Loss: 0.000847, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000847, Output Loss: 0.000001
+Training finished
+   outer 14: oracle_total=102 (PALQO used 82)  bestE=-7.505837  [356s]
+Epoch 3000, Training Loss: 0.001065, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.001064, Output Loss: 0.000001
+Training finished
+   outer 15: oracle_total=107 (PALQO used 87)  bestE=-7.508518  [379s]
+Epoch 3000, Training Loss: 0.000670, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000669, Output Loss: 0.000001
+Training finished
+   outer 16: oracle_total=113 (PALQO used 93)  bestE=-7.510958  [402s]
+Epoch 3000, Training Loss: 0.000592, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000592, Output Loss: 0.000001
+Training finished
+   outer 17: oracle_total=120 (PALQO used 100)  bestE=-7.513205  [425s]
+
+RESULT nq=8 seed=11: PALQO consumed 100 oracle calls but PALQO_energy_list has only 25 plotted points

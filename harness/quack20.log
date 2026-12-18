@@ -1,0 +1,45 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.01228785514831543
+Time elapsed (seconds): 0.009911060333251953
+  seed 2025: QuACK used 15 calls, best=-4.598011, gap=+15.7642, reached 1e-3 at None
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.016157865524291992
+Time elapsed (seconds): 0.004639148712158203
+  seed 7: QuACK used 15 calls, best=-1.546306, gap=+18.8168, reached 1e-3 at None
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.0058062076568603516
+Time elapsed (seconds): 0.007117033004760742
+  seed 42: QuACK used 15 calls, best=-3.547676, gap=+16.8265, reached 1e-3 at None
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Time elapsed (seconds): 0.0074770450592041016
+Time elapsed (seconds): 0.015282869338989258
+  seed 11: QuACK used 10 calls, best=-0.837759, gap=+19.5271, reached 1e-3 at None
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.027756690979003906
+Time elapsed (seconds): 0.24748015403747559
+  seed 99: QuACK used 15 calls, best=-2.774152, gap=+17.5809, reached 1e-3 at None

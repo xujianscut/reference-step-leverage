@@ -1,0 +1,55 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Step: 10,	Energy: -0.8243921995162964
+Step: 20,	Energy: -2.7567882537841797
+[nq=8 seed=2025] VQE baseline: 20 iters -> 20 oracle calls, E=-2.756788
+  PINN hidden=2400  params=11.8M  dev=mps
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Training finished
+   outer  0: oracle_total=24 (PALQO used 4)  bestE=-5.612647  [12s]
+Epoch 3000, Training Loss: 0.003627, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.003624, Output Loss: 0.000001
+Training finished
+   outer  1: oracle_total=28 (PALQO used 8)  bestE=-7.481159  [33s]
+Training finished
+   outer  2: oracle_total=33 (PALQO used 13)  bestE=-7.489499  [37s]
+Training finished
+   outer  3: oracle_total=39 (PALQO used 19)  bestE=-7.497089  [40s]
+Epoch 3000, Training Loss: 0.000249, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000248, Output Loss: 0.000001
+Training finished
+   outer  4: oracle_total=43 (PALQO used 23)  bestE=-7.522900  [63s]
+Training finished
+   outer  5: oracle_total=48 (PALQO used 28)  bestE=-7.527297  [78s]
+Training finished
+   outer  6: oracle_total=52 (PALQO used 32)  bestE=-7.540497  [88s]
+Epoch 3000, Training Loss: 0.000028, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000027, Output Loss: 0.000001
+Training finished
+   outer  7: oracle_total=57 (PALQO used 37)  bestE=-7.543753  [110s]
+Training finished
+   outer  8: oracle_total=63 (PALQO used 43)  bestE=-7.546727  [120s]
+Training finished
+   outer  9: oracle_total=70 (PALQO used 50)  bestE=-7.549467  [132s]
+Training finished
+   outer 10: oracle_total=74 (PALQO used 54)  bestE=-7.556201  [144s]
+Epoch 3000, Training Loss: 0.000039, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000038, Output Loss: 0.000001
+Training finished
+   outer 11: oracle_total=79 (PALQO used 59)  bestE=-7.558500  [166s]
+Training finished
+   outer 12: oracle_total=85 (PALQO used 65)  bestE=-7.560581  [179s]
+Training finished
+   outer 13: oracle_total=92 (PALQO used 72)  bestE=-7.562510  [192s]
+Training finished
+   outer 14: oracle_total=100 (PALQO used 80)  bestE=-7.564274  [204s]
+Training finished
+   outer 15: oracle_total=109 (PALQO used 89)  bestE=-7.565897  [216s]
+Training finished
+   outer 16: oracle_total=119 (PALQO used 99)  bestE=-7.567398  [226s]
+Training finished
+Step: 10,	Energy: -7.5687947273254395
+   outer 17: oracle_total=130 (PALQO used 110)  bestE=-7.568795  [234s]
+
+RESULT nq=8 seed=2025: PALQO consumed 110 oracle calls but PALQO_energy_list has only 25 plotted points

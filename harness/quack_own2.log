@@ -1,0 +1,69 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 2025: 180 params (5 qubits, depth 250 = overparameterised)
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.0071926116943359375
+Time elapsed (seconds): 0.00884699821472168
+Time elapsed (seconds): 0.0071659088134765625
+Time elapsed (seconds): 0.006081819534301758
+Time elapsed (seconds): 0.006932973861694336
+Time elapsed (seconds): 0.013553142547607422
+Time elapsed (seconds): 0.007542848587036133
+Time elapsed (seconds): 0.00740504264831543
+Time elapsed (seconds): 0.006891965866088867
+Time elapsed (seconds): 0.007005214691162109
+Time elapsed (seconds): 0.0075762271881103516
+Time elapsed (seconds): 0.0072209835052490234
+Time elapsed (seconds): 0.006978034973144531
+Time elapsed (seconds): 0.007173776626586914
+Time elapsed (seconds): 0.16107988357543945
+   QuACK         units=     57000 (E:15000 G:75)  best=-1.868159 reach=None  [28s]
+   GD lr=1e-3    units=   9000000 (E:0 G:25000)  best=-2.403216 reach=45360  [50s]
+   Adam lr=1e-2  units=   9000000 (E:0 G:25000)  best=-2.403215 reach=3240  [50s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 7: 180 params (5 qubits, depth 250 = overparameterised)
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.008745908737182617
+Time elapsed (seconds): 0.0075283050537109375
+Time elapsed (seconds): 0.00690913200378418
+Time elapsed (seconds): 0.007328987121582031
+Time elapsed (seconds): 0.0053119659423828125
+Time elapsed (seconds): 0.010759115219116211
+Time elapsed (seconds): 0.006699085235595703
+Time elapsed (seconds): 0.014002084732055664
+Time elapsed (seconds): 0.00797891616821289
+Time elapsed (seconds): 0.010390996932983398
+Time elapsed (seconds): 0.006911039352416992
+Time elapsed (seconds): 0.006979942321777344
+Time elapsed (seconds): 0.009820938110351562
+Time elapsed (seconds): 0.013998031616210938
+Time elapsed (seconds): 0.02296614646911621
+   QuACK         units=     57360 (E:15000 G:76)  best=-2.068997 reach=None  [28s]
+   GD lr=1e-3    units=   9000000 (E:0 G:25000)  best=-2.403216 reach=45360  [44s]
+   Adam lr=1e-2  units=   9000000 (E:0 G:25000)  best=-2.403217 reach=6120  [51s]
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 42: 180 params (5 qubits, depth 250 = overparameterised)
+<local> RuntimeWarning: overflow encountered in cast
+  loss, grads = self._value_and_grad(arrays)
+Time elapsed (seconds): 0.009090185165405273
+Time elapsed (seconds): 0.007195711135864258
+Time elapsed (seconds): 0.06697320938110352
+Time elapsed (seconds): 0.015895843505859375
+Time elapsed (seconds): 0.013576984405517578
+Time elapsed (seconds): 0.17152905464172363
+Time elapsed (seconds): 0.013480901718139648
+Time elapsed (seconds): 0.006598711013793945
+Time elapsed (seconds): 0.4512519836425781
+Time elapsed (seconds): 0.009248018264770508
+Time elapsed (seconds): 0.007300138473510742
+Time elapsed (seconds): 0.16820311546325684
+Time elapsed (seconds): 0.010849952697753906
+Time elapsed (seconds): 0.016365766525268555
+Time elapsed (seconds): 0.05737709999084473
+   QuACK         units=     56640 (E:15000 G:74)  best=-2.000508 reach=17654  [32s]
+   GD lr=1e-3    units=   9000000 (E:0 G:25000)  best=-2.403217 reach=45720  [51s]
+   Adam lr=1e-2  units=   9000000 (E:0 G:25000)  best=-2.403216 reach=2520  [48s]

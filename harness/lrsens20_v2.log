@@ -1,0 +1,36 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+  seed 2025 done
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+  seed 7 done
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+  seed 42 done
+GD:
+   eta=  0.01: --  (0/3)
+   eta=  0.03: 901.3k  (3/3)
+   eta=  0.05: 530.4k  (3/3)
+   eta=   0.1: 256.0k  (3/3)
+   eta=   0.2: 123.0k  (3/3)
+   eta=   0.3: 80.0k  (3/3)
+   eta=   0.5: 208.0k  (3/3)
+   eta=   0.7: --  (0/3)
+   eta=   1.0: --  (0/3)
+Adam:
+   eta= 0.003: 898.1k  (3/3)
+   eta=  0.01: 288.3k  (3/3)
+   eta=  0.02: 147.7k  (3/3)
+   eta=  0.05: 69.6k  (3/3)
+   eta=   0.1: 39.4k  (3/3)
+   eta=   0.2: 28.0k  (3/3)
+   eta=   0.3: 28.2k  (3/3)
+   eta=   0.5: 26.7k  (3/3)

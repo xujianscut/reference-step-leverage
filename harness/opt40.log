@@ -1,0 +1,52 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 2025: npar=240 Egs=-41.6711 E*=-41.602383 baseGD(lr.01)=5878
+    GD lr=0.1          calls=   566     10.4x  bestE=-41.657436
+    GD lr=0.3          calls=   164     35.8x  bestE=-41.663570
+    momentum .03/.9    calls=   142     41.4x  bestE=-41.663757
+    Adam lr=0.1        calls=    64     91.8x  bestE=-41.669167
+    L-BFGS-B           calls=    32    183.7x  bestE=-41.659355
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 7: npar=240 Egs=-41.6711 E*=-41.583885 baseGD(lr.01)=5885
+    GD lr=0.1          calls=   584     10.1x  bestE=-41.651627
+    GD lr=0.3          calls=   209     28.2x  bestE=-41.663589
+    momentum .03/.9    calls=   157     37.5x  bestE=-41.665958
+    Adam lr=0.1        calls=    65     90.5x  bestE=-41.668636
+    L-BFGS-B           calls=    35    168.1x  bestE=-41.662781
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 42: npar=240 Egs=-41.6711 E*=-41.607994 baseGD(lr.01)=5928
+    GD lr=0.1          calls=   584     10.2x  bestE=-41.663895
+    GD lr=0.3          calls=   203     29.2x  bestE=-41.665756
+    momentum .03/.9    calls=   130     45.6x  bestE=-41.666260
+    Adam lr=0.1        calls=    84     70.6x  bestE=-41.669693
+    L-BFGS-B           calls=    37    160.2x  bestE=-41.662979
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 11: npar=240 Egs=-41.6711 E*=-41.586773 baseGD(lr.01)=5829
+    GD lr=0.1          calls=   577     10.1x  bestE=-41.651508
+    GD lr=0.3          calls=   209     27.9x  bestE=-41.661560
+    momentum .03/.9    calls=   144     40.5x  bestE=-41.664494
+    Adam lr=0.1        calls=    94     62.0x  bestE=-41.669163
+    L-BFGS-B           calls=    34    171.4x  bestE=-41.644596
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+seed 99: npar=240 Egs=-41.6711 E*=-41.564362 baseGD(lr.01)=5891
+    GD lr=0.1          calls=   570     10.3x  bestE=-41.651470
+    GD lr=0.3          calls=   175     33.7x  bestE=-41.661137
+    momentum .03/.9    calls=   127     46.4x  bestE=-41.666348
+    Adam lr=0.1        calls=    82     71.8x  bestE=-41.669243
+    L-BFGS-B           calls=    37    159.2x  bestE=-41.662304

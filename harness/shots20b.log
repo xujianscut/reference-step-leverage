@@ -1,0 +1,11 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+nq=20 ||c||_1=18.0 E*=-20.362183
+  S=    10000 (sigma_E=0.1800): GD 0.01: 0.1:--,0.01:--,0.001:-- | GD 0.3: 0.1:203,0.01:--,0.001:-- | Adam 0.1: 0.1:78,0.01:--,0.001:-- | L-BFGS: 0.1:--,0.01:--,0.001:--
+  S=   100000 (sigma_E=0.0569): GD 0.01: 0.1:--,0.01:--,0.001:-- | GD 0.3: 0.1:38,0.01:209,0.001:353 | Adam 0.1: 0.1:46,0.01:87,0.001:99 | L-BFGS: 0.1:--,0.01:--,0.001:--
+  S=  1000000 (sigma_E=0.0180): GD 0.01: 0.1:--,0.01:--,0.001:-- | GD 0.3: 0.1:31,0.01:147,0.001:195 | Adam 0.1: 0.1:43,0.01:64,0.001:70 | L-BFGS: 0.1:--,0.01:--,0.001:--
+  S=100000000 (sigma_E=0.0018): GD 0.01: 0.1:--,0.01:--,0.001:-- | GD 0.3: 0.1:31,0.01:137,0.001:181 | Adam 0.1: 0.1:42,0.01:63,0.001:69 | L-BFGS: 0.1:29,0.01:53,0.001:64

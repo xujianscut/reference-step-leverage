@@ -1,0 +1,51 @@
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+<local> UserWarning: Couldn't find `optuna`, `cmaes`, or `nevergrad` so will use completely random sampling in place of hyper-optimization. It is recommended to install one of these libraries for higher quality contraction paths.
+  warnings.warn(
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+nq=8 S=100000 seed=99  sigma_E=0.0346  E*=-7.629953
+<local> UserWarning: dtype mismatch between input parameter and updated values. This can occur e.g. with jax and double precision arrays (in which case consider setting `jax.config.update("jax_enable_x64", True)` at startup or using single precision parameters directly). For now casting from float32 to float64.
+  warnings.warn(
+Step: 10,	Energy: -1.9059703293798995
+Step: 20,	Energy: -3.8628504425014767
+Training finished
+Epoch 3000, Training Loss: 0.004022, LR: 0.000000e+00
+Theta Loss: 0.000002, Epsilon Loss: 0.004019, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.000187, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000186, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.001504, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.001503, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.000053, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000052, Output Loss: 0.000001
+Training finished
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.000129, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000128, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.000013, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000012, Output Loss: 0.000001
+Training finished
+Training finished
+Epoch 3000, Training Loss: 0.000378, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000377, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.000161, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000160, Output Loss: 0.000001
+Training finished
+Epoch 3000, Training Loss: 0.000042, LR: 0.000000e+00
+Theta Loss: 0.000000, Epsilon Loss: 0.000041, Output Loss: 0.000001
+Training finished
+  surrogate  units=    17892 gap=+0.0548  [1150s]
+  GD0.3      units=    53760 gap@B=+0.0093 reach=33024
+  Adam       units=    53760 gap@B=+0.0158 reach=26688
+  SPSA       units=    53680 gap@B=+0.0871 reach=None
