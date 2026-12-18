@@ -13,7 +13,8 @@ def agg(path):
         v = [d[s][m]['speedup'] for s in d if d[s].get(m, {}).get('speedup')]
         if v: r[m] = (float(np.mean(v)), float(np.std(v, ddof=1)) if len(v) > 1 else 0.0, len(v))
     P={'opt_nq20.json':120,'opt_nq40.json':240,'heis_nq20.json':120}.get(os.path.basename(path),120)
-    r['_base'] = float(np.mean([d[s]['base'] for s in d]))*2*P*2/1000.0   # -> 10^3 circuit evals
+    G=3 if os.path.basename(path).startswith('heis') else 2   # Heisenberg: X, Y and Z bases
+    r['_base'] = float(np.mean([d[s]['base'] for s in d]))*2*P*G/1000.0   # -> 10^3 circuit evals
     r['_n'] = len(d)
     return r
 
@@ -22,7 +23,7 @@ rows = [("TFIM, $n{=}20$", "opt_nq20.json"),
         ("Heisenberg, $n{=}20$", "heis_nq20.json")]
 lines, notes = [], []
 for label, f in rows:
-    a = agg(f)
+    a = agg(os.path.join(_ROOT, "harness", f))
     if not a: continue
     cells = [f"{a[m][0]:.1f}$\\pm${a[m][1]:.1f}" if m in a else "--" for m in MS]
     lines.append(f"{label} & {int(a['_base'])} & " + " & ".join(cells))

@@ -39,6 +39,7 @@ This rebuilds `paper/` from the stored raw outputs only (no circuit simulation).
 |---|---|
 | `tab_eta`, `tab_tols`, `tab_knobs`, `tab_qbase`, `tab_quack`, `tab_noisy` | `experiments/mktables_main.py` |
 | `tab_scen`, `tab_scen_noisy` | `experiments/mkscen2tab.py` |
+| `tab_heldout` | `experiments/heldout.py` (add `--post` for the second accounting convention) |
 | `tab_wall` | `experiments/wallclock.py` |
 | `fig_curves` | `experiments/mkfig_curves.py` |
 | `tab_speedup` | `harness/mktables.py` |
@@ -48,6 +49,10 @@ This rebuilds `paper/` from the stored raw outputs only (no circuit simulation).
 | `fig_theory_shots` | `harness/mkfig2.py` |
 | `tab_hw`, `tab_bias` | `hardware/mkhw2.py` |
 | `tab_duel` | `hardware/mkduel2.py` |
+
+## Accounting conventions
+
+Costs are circuit evaluations, `G*n_energy + 2pG*n_grad` (G = 2 for TFIM, 3 for Heisenberg). By default a run's cost to a target is the count at the first evaluation whose true energy meets it. `experiments/rescore.py` re-scores the Koopman runs under a second convention: an iterate produced by k gradient calls costs k gradients, and an energy scan is charged in full.
 
 ## Rerun the experiments
 
